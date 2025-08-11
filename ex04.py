@@ -1,0 +1,10 @@
+
+a = input("Type something: ")
+print("What is the primitive type of this value ?", type(a))
+print("Is there only space? ", a.isspace())
+print("Is it a number ? ", a.isnumeric())
+print("Is it a alphabetical ? ", a.isalpha())
+print("Is it alphanumeric ? ", a.isalnum())
+print("Is it in uppercase ? ", a.isupper())
+print("Is it in lowercase ? ", a.islower())
+print("is it capitalized? ", a.istitle())
